@@ -1,0 +1,142 @@
+Search Query,Search Results,timestamp
+Explain project requirements,"'
+================================================================================
+Result 1 | Source: W1.pptx (PPTX) | Chunk #1
+================================================================================
+Slide 4:
+Syllabus review
+
+Slide 5:
+Introduction to Machine Learning
+
+Slide 6:
+What is Machine Learning?
+“Field of study that gives computers the ability to learn without being explicitly programmed” – Arthur Samuel, IBM, 1959
+
+Learning is usually defined as “gaining skill or knowledge through experience”
+
+Two different types of learning:
+Task-based – build expertise at a task
+Generalization – transfer of learning from narrow situations to broader ones
+
+Slide 7:
+Why do we need ML?
+There is some benefit to automating tasks
+Perform better, faster and/or cheaper than humans
+
+It is unfeasible to do manually with traditional software
+Specifying the rules may be too complex
+We may not know the rules
+
+Slide 8:
+What is a model?
+A model is a useful approximation of a non-random phenomenon
+Model y=f(x)+𝛆
+Input variable(s)
+x
+Output variable(s)
+y
+We might think of models as a method of compressing knowledge into a finite set of numbers (parameters)
+
+
+================================================================================
+Result 2 | Source: W1.pptx (PPTX) | Chunk #0
+================================================================================
+Slide 1:
+AIPI 520:Modeling Process & Algorithms
+
+Slide 2:
+“It is easy to sit in your office and run an algorithm on a data set you downloaded from the web.  
+
+It is very hard to identify a problem for which machine learning may offer a solution, determine what data should be collected, select or extract relevant features, chose an appropriate learning method, select an evaluation method, interpret the results, involve domain experts, publicize the results to the relevant scientific community, persuade users to adopt the technique, and (only then) to truly have made a difference.”
+
+- Wagstaff, “Machine Learning that Matters”
+Context
+
+Slide 3:
+What we will learn
+Modeling process best practices
+Modeling, evaluation, interpretation
+Key algorithms
+How they work
+Strengths and limitations
+How to get the most from them
+Applying ML to real-world structured data
+
+Slide 4:
+Syllabus review
+
+Slide 5:
+Introduction to Machine Learning
+
+
+================================================================================
+Result 3 | Source: W1.pptx (PPTX) | Chunk #5
+================================================================================
+Slide 18:
+Example: using heuristics
+How might we predict the daily sales at the University Store using heuristics, rather than building a model?
+
+Slide 19:
+Establishing a baseline
+Project Start
+Heuristic Baseline
+ML 
+Baseline
+Is ML necessary to reach a satisfactory level?
+Is ML worth the boost in performance?
+ML v2
+ML v3
+Performance
+
+Slide 20:
+Heuristics as a baseline
+Question: 
+”Imagine you’re given a new, unfamiliar problem to solve with machine learning.  How would you approach it?”
+https://eugeneyan.com/writing/first-rule-of-ml/
+
+Slide 21:
+Modeling Process
+
+Slide 22:
+Algorithm selection
+Depending on our task, we have a variety of algorithms to choose from
+No one algorithm is always better (“no free lunch theorem”)
+Our selection will depend on three criteria:
+Interpretability
+Performance
+Computational Cost
+Algorithm Selection
+
+
+================================================================================
+Result 4 | Source: Knowledge Check_final.pdf (PDF) | Chunk #22
+================================================================================
+class. The class with the highest probability is chosen as the predicted class. Unlike logistic 
+regression, which uses the negative log likelihood, softmax regression uses cross-entropy as its 
+cost function, which is minimized using gradient descent.
+
+
+================================================================================
+Result 5 | Source: Knowledge Check_final.pdf (PDF) | Chunk #20
+================================================================================
+Page 10:
+题目中文翻译： 
+描述在逻辑回归中如何使用梯度下降优化参数。 
+Sample Answer 
+In logistic regression, we optimize the model parameters (weights) by minimizing a cost 
+function, typically the negative log likelihood (NLL). Gradient descent is used to achieve this 
+optimization iteratively. The process involves calculating the gradient of the cost function with 
+respect to each parameter, which indicates the direction of steepest ascent. By updating the 
+parameters in the opposite direction of the gradient (steepest descent), we iteratively move 
+towards the parameter values that minimize the NLL. The learning rate determines the step size 
+in each iteration, and care must be taken to choose an appropriate learning rate to ensure 
+convergence. 
+Sample Answer 中文翻译： 
+在逻辑回归中，我们通过最小化代价函数（通常是负对数似然 NLL）来优化模型参数
+（权重）。梯度下降通过迭代来完成这一优化。具体过程是计算代价函数对每个参数的梯
+度，它表示最陡上升方向；然后将参数沿梯度的反方向更新，从而逐步接近使 NLL 最小
+的参数值。学习率决定每次更新的步长，选择适当的学习率对确保收敛非常重要。 
+ 
+Question 3
+",2025-11-25 13:22:23.617769
