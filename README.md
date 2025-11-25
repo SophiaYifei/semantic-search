@@ -8,7 +8,7 @@ A semantic search engine that allows you to search through course materials (PPT
 - **Semantic Search**: Understands meaning, not just keywords
 - **Smart Chunking**: Intelligently splits documents to find precise results
 - **Persistent Storage**: Vector database saves processing time
-- **Interactive UI**: Easy-to-use Gradio web interface
+- **Interactive UI**: Easy-to-use Streamlit web interface
 
 ## 🚀 Quick Start
 
@@ -26,38 +26,34 @@ A semantic search engine that allows you to search through course materials (PPT
 
 3. **Run the app**:
    ```bash
-   python app.py
+   streamlit run app.py
    ```
 
 4. **Access the interface**:
-   - Open the URL shown in terminal (usually `http://127.0.0.1:7860`)
+   - Open the URL shown in terminal (usually `http://localhost:8501`)
 
-### Deployment to Hugging Face Spaces
+### Deployment to Streamlit Cloud
 
-1. **Create a Hugging Face account** and create a new Space
+1. **Create a GitHub account** and create a new repository
 
-2. **Upload your files**:
-   ```
-   semantic_search/
-   ├── app.py
-   ├── requirements.txt
-   ├── README.md
-   ├── chromadb/          (upload the entire folder)
-   └── data/              (optional, if you want to reprocess)
-   ```
-
-3. **Configure Space settings**:
-   - SDK: Gradio
-   - Python version: 3.10+
-
-4. **Push to Hugging Face**:
+2. **Push your code to GitHub**:
    ```bash
    git init
-   git add .
-   git commit -m "Initial commit"
-   git remote add origin https://huggingface.co/spaces/YOUR_USERNAME/YOUR_SPACE_NAME
+   git add app.py requirements.txt README.md chromadb/ .gitignore
+   git commit -m "Initial commit: Semantic search engine"
+   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
    git push -u origin main
    ```
+
+3. **Deploy to Streamlit Cloud**:
+   - Visit https://streamlit.io/cloud
+   - Sign in with GitHub
+   - Click "New app"
+   - Select your repository
+   - Set main file path to `app.py`
+   - Click "Deploy"
+
+4. **Your app will be live at**: `https://YOUR_APP_NAME.streamlit.app`
 
 ## 📁 Project Structure
 
@@ -110,7 +106,7 @@ semantic_search/
 - **Chunking Strategy**: RecursiveCharacterTextSplitter (1000 chars, 200 overlap)
 - **Vector Database**: ChromaDB (persistent storage)
 - **Similarity Metric**: Cosine similarity
-- **UI Framework**: Gradio
+- **UI Framework**: Streamlit
 
 ## 📝 Notes
 
