@@ -137,7 +137,7 @@ semantic_search/
 
 ## 👤 Author
 
-Built for AIPI 510: Data Sourcing for Analytics - Week 13
+Yifei Guo. This repository is built for AIPI 510: Data Sourcing for Analytics - Week 13
 
 ## 📄 License
 
